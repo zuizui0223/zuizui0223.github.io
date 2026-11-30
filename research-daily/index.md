@@ -2,6 +2,10 @@
 
 ## 最新レビュー
 
+**[2026-12-01 — 63 repos / 16 updated / 47 no update detected](2026-12-01.html)** — GESUI河川winner・EPA階層、TURNOVER固定16種24年、FD Bombus構成、FCP白特異性・ADAPTIVE-GAIN属帰無、ODSP間引き。
+
+[2026-12-01 完全版Markdown](2026-12-01.md)
+
 **[2026-11-30 — 63 repos / 17 updated / 46 no update detected](2026-11-30.html)** — GESUI優占順位と種identity、MOIS色構成・季節非支持、FCP系統調整、ADAPTIVE-GAIN非共有属、KNK近隣共変動、FD/BATTER転移FAIL。
 
 [2026-11-30 完全版Markdown](2026-11-30.md)
