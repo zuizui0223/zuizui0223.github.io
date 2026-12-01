@@ -2,6 +2,10 @@
 
 ## 最新レビュー
 
+**[2026-12-02 — 64 repos / 20 updated / 44 no update detected](2026-12-02.html)** — AZAMI新規気候と形質共有、FD形態方向、BATTER翼・採餌空間、TURNOVER局所相殺、GESUI順位とGrassworks、ALAN・TETSU・BOIDS、island-B新設。
+
+[2026-12-02 完全版Markdown](2026-12-02.md)
+
 **[2026-12-01 — 63 repos / 16 updated / 47 no update detected](2026-12-01.html)** — GESUI河川winner・EPA階層、TURNOVER固定16種24年、FD Bombus構成、FCP白特異性・ADAPTIVE-GAIN属帰無、ODSP間引き。
 
 [2026-12-01 完全版Markdown](2026-12-01.md)
