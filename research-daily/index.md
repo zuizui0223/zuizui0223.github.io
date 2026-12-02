@@ -2,6 +2,10 @@
 
 ## 最新レビュー
 
+**[2026-12-03 — 65 repos / 26 updated / 39 no update detected](2026-12-03.html)** — SUIIKI新規・水域順序、BATTER姉妹種と二層SDM、FD形態対温度、GESUI固定努力反証、TURNOVER機能多様性分解、ISLAND-B図・IZU-CORE再現性。
+
+[2026-12-03 完全版Markdown](2026-12-03.md)
+
 **[2026-12-02 — 64 repos / 20 updated / 44 no update detected](2026-12-02.html)** — AZAMI新規気候と形質共有、FD形態方向、BATTER翼・採餌空間、TURNOVER局所相殺、GESUI順位とGrassworks、ALAN・TETSU・BOIDS、island-B新設。
 
 [2026-12-02 完全版Markdown](2026-12-02.md)
