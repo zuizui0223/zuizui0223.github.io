@@ -2,6 +2,10 @@
 
 ## 最新レビュー
 
+**[2026-12-05 — 65 repos / 20 updated / 45 no update detected](2026-12-05.html)** — BATTER鉛直順位と分離幅・現地較正、GESUI四期間寄主機会、FD/AG地理・局所補完、SUIIKI全国FAIL、FCP proxy非支持、IZU-CORE原ケース再集約。
+
+[2026-12-05 完全版Markdown](2026-12-05.md)
+
 **[2026-12-04 — 65 repos / 14 updated / 51 no update detected](2026-12-04.html)** — BATTER立体SDMの条件付き配分と外部FAIL、GESUI優占除去、SUIIKI滞在と水流、FDバックアップ、AZAMI形質再配分。
 
 [2026-12-04 完全版Markdown](2026-12-04.md)
@@ -165,6 +169,7 @@
 
 ## 公開アーカイブ
 
+- [2026-12-05](2026-12-05.html)
 - [2026-12-04](2026-12-04.html)
 - [2026-12-03](2026-12-03.html)
 - [2026-12-02](2026-12-02.html)
