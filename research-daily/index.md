@@ -2,6 +2,10 @@
 
 ## 最新レビュー
 
+**[2026-12-07 — 66 repos / 21 updated / 45 no update detected](2026-12-07.html)** — KANSO北半球年輪、FD資源ニッチの局所/遠隔非同調、BALANCE花粉配分、TURNOVER窒素資源軸、BOIDS捕食・餌機会、SUIIKI局所CPUEと広域非支持。
+
+[2026-12-07 完全版Markdown](2026-12-07.md)
+
 **[2026-12-06 — 66 repos / 16 updated / 50 no update detected](2026-12-06.html)** — KANSO新設・継続乾燥と種別バイオマス、AZAMI方向中立距離、FD/AG実証移管と両側対比、ISLANDハチ・花筒、SUIIKI全間隔FAIL。
 
 [2026-12-06 完全版Markdown](2026-12-06.md)

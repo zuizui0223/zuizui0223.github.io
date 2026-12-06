@@ -1,0 +1,105 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily — 2026-12-07</title><style>body{max-width:1050px;margin:auto;padding:30px 22px;background:#0e171a;color:#e9f0ed;font:16px system-ui,-apple-system,sans-serif;line-height:1.75}h1,h2,h3{line-height:1.35;color:#f5fff9}h2{border-bottom:1px solid #39504b;padding:20px 0 8px}h3{margin-top:28px}a{color:#abd9c9}a:hover{color:#e5fced}table{border-collapse:collapse;display:block;overflow-x:auto;width:100%;font-size:.85rem}th,td{border:1px solid #334d49;padding:9px 12px;vertical-align:top;text-align:left;min-width:100px}th{background:#1c3030}tr:nth-child(even){background:#132320}strong{color:#f2ffb3}nav{margin-bottom:22px}main{overflow-wrap:anywhere}p{margin:12px 0}li{margin:6px 0}code{color:#dae7ee;overflow-wrap:anywhere}</style></head><body><nav><a href="../">← Home</a> / <a href="index.html">Research Daily</a> / <a href="2026-12-07.md">Markdown原本</a></nav><main><h1>GitHub 全リポ日次研究レビュー — 2026年12月7日</h1>
+<p>実行開始：2026-12-07 06:01 JST（Asia/Tokyo）。比較起点：2026-12-06 06:03 JST。接続済みownerの66リポを再列挙（前回比0）、各default branchの最近100件以内を取得、期間内96コミット（研究95・前日公開1）、更新PR70件（18リポ）、独立Issue検索0件。和集合21更新検出（研究20・サイト1）、45未検出。PR更新日時は新規fitを意味しない。主要8 PRの累積ファイル一覧、選択した固定headの結果・台帳・commit diffとPR本文を確認。全非default branch、全70 PRの全差分、全原データ・CIの独立再実行は未監査。未検出は変更なしの保証ではない。実行成功は原リポの記録による。特に長大なBOIDS・FDの全補助結果は未網羅。</p>
+<h2>1. 実際に何が変わったか</h2>
+<table>
+<tr><th>リポ</th><th>変更</th><th>判定</th></tr>
+<tr><td><a href="https://github.com/zuizui0223/kanso/commit/7f5b54cdafd204df43b4b1d2cf18b0fad506c0cc">KANSO</a></td><td>main63件、年輪の北半球マクロ、混植・根系、実収穫と累積回復、README・解析コード・図・CSV</td><td>新規記述支持</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/fd/pull/143">FD #112,114–143</a></td><td>31更新PR、資源ポートフォリオ、局所と遠隔、系統、実測花形態、Somerset花粉、v0.18統合稿</td><td>新規支持＋厳格帰無限定</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/boids/pull/271">BOIDS #271</a></td><td>229累積変更パス、捕食者–魚・海鳥・海洋哺乳類、原資料・解析・図</td><td>新規条件付き支持＋多数FAIL</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/balance/pull/295">BALANCE #295</a></td><td>ソバの体表花粉配分・Primula実花粉移送、3原資料結果JSON</td><td>新規支持</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/turnover/pull/94">TURNOVER #92–95</a></td><td>BioCON固定種の資源軸FD、NutNet同一ブロック、形質source HOLD</td><td>新規探索支持</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/suiiki/commit/8e11098a8482f724d7f70bd9c4ccbcdbb45200b4">SUIIKI</a></td><td>main20件、河川経路、Rio Grande実魚CPUE、全国低流量、原資料監査</td><td>局所記述支持・広域非支持</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/payoff/pull/460">PAYOFF #453–462</a></td><td>18地点の凍結予測、移動開始と到着の時間制約</td><td>最終一般化非支持・条件付き診断</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/keiba/pull/167">KEIBA #156,166,167</a></td><td>歴史的勝馬速度分布の順位変化</td><td>非生態実測・限定</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/izu-core/pull/689">IZU-CORE #685–689</a></td><td>main12件、図5印刷版、歴史R5資料のハッシュ復元</td><td>再現性・編集</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/island/pull/382">ISLAND #377,379,381,382</a></td><td>GloPL等の証拠棚卸し、辞書・投稿用パッケージ</td><td>既存結果整理</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/island-B/pull/1">ISLAND-B #1</a></td><td>原産不確実性・A/B境界</td><td>既報判定維持</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/fcp/pull/297">FCP #296–297</a></td><td>同所訪花support失敗、年を分離した色地理反復設計</td><td>未採点</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/azami/pull/181">AZAMI #181</a></td><td>方向中立距離PR更新</td><td>当日追加結果未確認</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/tetsu/pull/34">TETSU #34</a></td><td>鉄道三分類群原稿・再現</td><td>既存成果</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/adaptive-gain/pull/255">ADAPTIVE-GAIN #255</a></td><td>順序利得のローカル再現</td><td>数理・既存結果</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/egwee/pull/87">EGWEE #87</a></td><td>機能的アクセスv0.3、理論を本文・実証をSI</td><td>編集</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/alan/pull/103">ALAN #103</a></td><td>JVS湿潤性原稿更新</td><td>既存証拠</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/Structural/pull/475">Structural #475</a></td><td>甲虫寄主研究PR更新</td><td>当日新規結果未確認</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/onishibari/pull/4">ONISHIBARI #4</a></td><td>二遺伝子座・既刊比率</td><td>理論、当日新規実測未確認</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/mois/pull/206">MOIS #206</a></td><td>花色Draft更新</td><td>sealed新判定未確認</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/zuizui0223.github.io/commit/5f131728e5e19cd5091bfdc0ba911b9633c71179">公開サイト</a></td><td>前日レビュー1コミット</td><td>研究結果ではない</td></tr>
+</table>
+<h2>2. KANSO — 年次成長が戻ることと失った成長を取り戻すことは別</h2>
+<p><strong>新規に支持された記述的マクロ結果。</strong> NOAA年輪・GPCC、38か国1,995系列455気候セル、9,483系列×干ばつ開始、5年後まで完全8,664。1940–2000資料、開始1943–1998。未来の非干ばつ条件を外した新推定対象。</p>
+<table>
+<tr><th>地域</th><th>開始年RWI偏差</th><th>翌年</th><th>5年後</th><th>6年累積RWI-years</th></tr>
+<tr><td>全体</td><td>−.0381</td><td>−.0604</td><td>−.0097</td><td>−.1860</td></tr>
+<tr><td>北米</td><td>−.0421</td><td>−.0604</td><td>−.0109</td><td>−.2094</td></tr>
+<tr><td>欧州</td><td>−.0573</td><td>−.0700</td><td>−.0163</td><td>−.2130</td></tr>
+<tr><td>アジア</td><td>−.0126</td><td>−.0564</td><td>+.0002</td><td>−.1118</td></tr>
+</table>
+<p>翌年の各地域区間は0を含まない。全体翌年95%区間［−.0711,−.0484］、5年後［−.0219,+.0030］、累積［−.2391,−.1268］。各地域累積も負。5年後の年次偏差が基準以上でも累積が負の状態は1,125/8,664（等セル重み13.65%）。5年内の再干ばつ3,154/9,483、等セル32.38%、追跡不明56件。アジアの静穏年基準5年後−.0287［−.0530,−.0042］。144曲線点の独立検算最大差5.55×10⁻¹⁷。これは既知のレガシー現象を新発見とするのではなく、共通時間軸で年次・累積・再来を分けた結果。回復完了・地域差の検定、最初の干ばつ単独因果、炭素量、現代全球森林への外挿は不可。</p>
+<p><strong>実験補助事例。</strong> Schärerの8ペアで乾燥中115.945 g/m²損失、再湿潤後52.210超過、残存63.735、補償45.0%［36.7,58.4］。スイス2地点3年次、1,170収穫・206区画年、乾燥時季節収量は単植9,799、2種11,653、4種13,536 kg/ha。比例損失の低下は不確定。Zurich 2013種別の相殺率40.3%/48.7%でも4種の正味損失は単植期待より657 kg/ha大きい。別の共通種別枠で追加損失783.2のうち対照収量規模302.7［142.5,448.3］、他2成分不確定。チコリの単植負・特定混植正の符号反転が各年次の独立ペア分割で再現。4種・2地点で根系区分の異なる相手+4.56 pp［.38,9.13］、配分調整後+4.01で区間0を含む。マメ科区分の異なる相手の調整後+3.96［.36,7.30］。促進・吸水深・一般性は未証明。独立32種、Konza、Kreyling原データは未取得。ドイツ低土壌水分13イベントでは損失からの回復仮説を支持せず。GPP247地点は最初の非干ばつ追跡26地点のみ、新fitなし。</p>
+<p>論文化：年次の基準接近と累積成長不足・再来を主題にし、実収穫量の回復不足を別の補助資料とする。混植収量が高いことと乾燥抵抗性が高いことを区別。</p>
+<p><a href="https://github.com/zuizui0223/kanso/blob/7f5b54cdafd204df43b4b1d2cf18b0fad506c0cc/docs/NOAA_NORTHERN_TRAJECTORY_RESULTS_20261206.md">年輪原結果</a>・<a href="https://github.com/zuizui0223/kanso/blob/7f5b54cdafd204df43b4b1d2cf18b0fad506c0cc/ECOLOGICAL_RESULTS.md">全生態証拠台帳</a></p>
+<h2>3. FD × Adaptive-gain — 形態の冗長性から資源利用ニッチの冗長性へ</h2>
+<p><strong>新規に支持された条件付き記録被覆。</strong> #125 595網142アンカー：局所被覆は一様42.35%、形態46.21%、単独資源ニッチ45.61%、複合43.92%。8/8仕様・削除感度で複合−形態は負。#126 571網121アンカー：地理候補あり+5.46 ppでも地理マスク被覆−.47 pp（不確定）、地理周辺度数整合では負。#127 464焦点/448ドナー網、93アンカー、14由来群、16ブロック、run 47606118016。</p>
+<table>
+<tr><th>複合ニッチ選択−形態選択</th><th>差 pp</th></tr>
+<tr><td>局所記録資源被覆</td><td>−1.9531</td></tr>
+<tr><td>遠隔記録リンク</td><td>+6.0364</td></tr>
+<tr><td>遠隔リンクのうち局所投影になかった成分</td><td>+4.3558</td></tr>
+</table>
+<p>遠隔差は全8仕様と焦点群・ブロック削除で正。遠隔候補あり+15.48 pp。候補7,169アンカー行中5,681は適格ドナーなし。局所と遠隔は同じ分母でない。#130 複合−単独ニッチも遠隔+1.47〜3.53 pp（8/8仕様正、局所全負）、主要+2.257＝記録可用性+1.655＋条件付き被覆+.603（丸め）。#131 個別ヒット・資源・焦点次数固定の別all-bee枠では遠隔+0.082/+0.098 ppまで小さく、ドナー次数まで固定すると−.0075/−.0081 pp、削除範囲0を含む。適格集合も変わるため因果的減衰としない。#128/129同一資源・遠隔ロスター厳格比較は取得エラーで未推定。したがって「候補2種が互いに補完し、アンカーの資源を共同で覆う」ことは示唆されるが、局所と地域間の一般的な尺度効果、実送粉・種消失後の補償、相互交換可能性は未証明。</p>
+<p><strong>既存結論の限定・強化。</strong> #123 598網241種11,830ペア、ITDの追加予測利益1.378/1.390%、毛形質・交互作用は悪化。形態遠距離でも観測Sørensen≥.5は10.53/11.61%。#116 138網121種736ペア、他出典宿主重複+.09663/+.15277、全出典削除正。#124 134網113種639ペア10群、512-draw感度：宿主重複+.025438/+.021649、在来植物相距離−.029348/−.021555、降水距離−.023515/−.021054、10/10削除同方向。元wrapperのZIP容器差によるFAILを保存、同一内容のhash監査通過。厳格9群support不足。#120 系統距離を加えても植物相係数負（−.026794/−.038242）、全モデル外部MSEは改善せず。#115 気候追加で地理係数−.10097→−.06145だが外部予測悪化。いずれも記述的関連、独立追試・因果媒介ではない。</p>
+<p><strong>実資源・花粉の新しい証拠。</strong> #141 Somerset 93働きバチ・3農場・3分類identity・29植物属：identity別補正は共有補正に対し花単位16.31%、蜜18.13%、花粉20.08%の誤差低減、3農場全正。供給なしidentity平均損失.269151が花単位identity加算.399222より良く、供給追加の優位性なし。運搬花粉の配列相対組成で、真の摂食・送粉量ではない。#136 Villavicencio 623時間ターンオーバー四つ組、年削除区間すべて0を含む。#132–139実測花筒・蜜組成・花粉量・Costa Ricaの適格不足、無推定。#142局所ハチ属期待はraw gainの86.2%（厳格84.7%）、残差.01824/.01707で厳格区間は0を含む。ハチドリ観測口器分散は既存次数帰無より11.2%小さいが属内帰無は取得失敗で未推定。両者の差は未検定。</p>
+<p><strong>論文化。</strong> v0.18 “Local resource overlap and cross-region link coverage favour different pollinator pairs”、31頁・主4補4図・24仕様2,080結果行を保持。7,413 visible words、SI20表、成功解析再実行なし。既存送粉理論より、資源被覆の尺度・分母・候補集合による違いを中心にする。</p>
+<p><a href="https://github.com/zuizui0223/fd/pull/143">統合原稿</a>・<a href="https://github.com/zuizui0223/fd/pull/125">資源ニッチ原結果 #125</a>・<a href="https://github.com/zuizui0223/fd/actions/runs/47606118016">#127成功run</a>・<a href="https://github.com/zuizui0223/fd/blob/148b5e8c5ec19a63b6368ff6577702c80ea1c735/docs/FD_RESOURCE_NICHE_VERIFIED_SYNTHESIS_20261206.md">証拠統合</a>・<a href="https://github.com/zuizui0223/fd/pull/131">#131</a>・<a href="https://github.com/zuizui0223/fd/pull/141">花粉 #141</a>・<a href="https://github.com/zuizui0223/fd/pull/142">#142</a></p>
+<h2>4. BOIDS — 捕食者と魚の位置、遭遇、捕獲、繁殖は異なる段階</h2>
+<p><strong>新規に支持された限定的実測再解析。</strong> パイク13個体67試行117攻撃4,487候補魚行、個体外評価。捕食者相対距離・方向・向き・魚群内順位の標的的中率72.37%、群配置のみ7.43%、均等2.68%。配置追加の主対数損失利得+.009605［−.031610,+.050230］、捕獲成否への加速度利得+.020559で不確定。配置を捕獲モデルへ追加すると−.032974［−.057943,−.011987］、3罰則全悪化。配置の因果的役割を否定しない。鳥の攻撃の中央−周辺で魚波指標+9.51［5.68,13.21］、同一sequence+7.75、捕獲率差不確定。既報の防御機構を新発見とはしない。</p>
+<p><strong>資源機会の時間・空間。</strong> カジキ29完全攻撃で魚群面積中央値（攻撃2秒前比）1→6.976（攻撃時）→1.972（2秒後）、27/29で基準より拡大、28/29でピークから収縮。原研究5魚群の再解析。アラスカ既刊集計では11月→3月に鳥随伴学校割合17.48→26.50%だが、学校/km 4.965→1.895、鳥随伴学校/km .868→.502。随伴割合上昇を遭遇数上昇と取り違えない。PDF表の画像検証・原データなし。バレンツ海9年の刊行集計では魚平均と均等度proxyの順位相関+.460、全削除正、魚平均と鳥平均相関+.126。占有面積・尺度間の同一効果ではない。</p>
+<p><strong>広域資源と繁殖。</strong> Curyの既刊データ、5海域17系列401対応：魚資源が各系列平均以上のとき海鳥繁殖標準化値差+.774670、共有餌記録重み+.786921、5/5海域正、1系列は負。原著の既知関連の別重み記述で独立追試ではない。NZ136調査6地域では魚群面積・長さの追加でイルカ出現の対数損失が.06671/.07656改善（6/6・5/6地域正）、ペンギンの全主要ゲートFAIL。4クジラ578潜水で餌指数に実潜水深を加える利得+.075357、3罰則4頭正だが餌指数の深度への追加は小さく不安定。実潜水深は独立餌深度でない。</p>
+<p><strong>反証。</strong> Hauraki 19日99対応イベントで鯨類ありの鳥採餌割合−.372［−.478,−.269］、正方向仮説FAIL。NPPSD 415,896区間801調査ID、鳥の表層性差+.00688［−.00757,+.02095］、距離10–50km仮説FAIL。全球鳥–鳥採餌深度役割差+.106［−.200,+.395］非支持。アトランティックの同日行動レパートリー超過+.0423だが船2隻で支持停止。サケ傷は単一地理ブロックに記録集中、空白は不在でない。実魚群への鳥・海洋哺乳類の因果的促進、集団防御の一般則は未確立。</p>
+<p>論文化：捕食の段階と資源アクセス・遭遇の分母を分離。局所実験から全球捕食機構へ直接外挿しない。</p>
+<p><a href="https://github.com/zuizui0223/boids/pull/271">BOIDS #271</a>・<a href="https://github.com/zuizui0223/boids/blob/6e0a3aab9c9caf24ce3386b2a2bd9b51b1652dae/validation_predator_feedback_v1/V25_PIKE_TARGET_CAPTURE_RESULT.md">パイクv25</a>・<a href="https://github.com/zuizui0223/boids/blob/6e0a3aab9c9caf24ce3386b2a2bd9b51b1652dae/validation_predator_feedback_v1/V27_FISH_SEABIRD_MACRO_RESULT.md">海鳥繁殖v27</a>・<a href="https://github.com/zuizui0223/boids/blob/6e0a3aab9c9caf24ce3386b2a2bd9b51b1652dae/validation_predator_feedback_v1/V28_SEASONAL_SCHOOL_ASSOCIATION_RESULT.md">季節v28</a></p>
+<h2>5. BALANCE — 花粉の総量と正しい相手への配分</h2>
+<p><strong>新規に支持された原資料の再解析。</strong> ソバ156昆虫16種12属9日：同一昆虫で短花柱型由来花粉の頭部配分割合−長花柱型由来の頭部割合+.134874［.109755,.160252］、全16種12属9日正、130/156個体正。種平均総花粉量120.22〜1934.10と配分差の相関+.162。口吻長の種内調整傾き−.3156/mm、区間上端+.000273、p=.0502で不確定。体表配分は柱頭付着・繁殖ではない。</p>
+<p>Keller Primula 41完全donor-runs：短花柱型/長花柱型の相互型受け手配分率lnRRはP. elatior +.44057［.22449,.59274］、P. vulgaris +1.04564［.72417,1.34312］。総移送lnRR −.0642/−.1156は不確定。P. vulgarisの相互型花粉数+.93009［.50614,1.32116］。Brys野外356柱頭行318群、森林Lは雌性不正確度と正当花粉割合−.22217（Holm .00680）、森林S総量−.25506（.00397）、草地S総量−.22273（.0000567）。場所/花型間の直接交互作用ではない。受粉量と正当配分を分けることで繁殖制約の位置を特定する論文へ。既報の異型間送粉の新発見・実種子形成の証明ではない。</p>
+<p><a href="https://github.com/zuizui0223/balance/pull/295">全原結果 #295</a>・<a href="https://github.com/zuizui0223/balance/actions/runs/47596409541">ソバ実行</a></p>
+<h2>6. TURNOVER — 生産量に隠れる資源軸の機能多様性</h2>
+<p><strong>新規探索支持。</strong> BioCON固定16種48区画24年6リング1,150行、外部固定ambient単植資源参照。N添加により残留窒素R_star軸Rao Q −.075002［−.091489,−.056329］（−27.38%）、光I_star軸−.001425［−.007155,+.003957］、二軸−.038213［−.047313,−.028657］。R−I −.073577、6/6リング負。総バイオマス+1.5356 g/m²で同等性は未証明。R軸の条件付き距離成分−.071830、遭遇−.003171。固定参照形質による算術分解で実測ニッチ占有・平衡資源要求やFD→B因果ではない。NutNet同一45ブロック19地点の広葉−イネ科草丈Q差−.06523、18/19負だが18座標&lt;20、記述のみ。GIFT身長6/16でHOLD、27地点葉N/P/K原資料401/403で未推定。</p>
+<p>論文化：栄養による群集再配分は資源軸により異なる。生産量だけで機能構成を評価しない。<a href="https://github.com/zuizui0223/turnover/pull/94">BioCON結果 #94</a>・<a href="https://github.com/zuizui0223/turnover/pull/92">同一ブロック #92</a></p>
+<h2>7. SUIIKI — 減水時の局所的な捕獲密度と広域変化を区別</h2>
+<p><strong>新規記述支持。</strong> Rio Grande 40訪問400トランセクト、同一7地点の最終対基準採集面積標準化CPUE比：red shiner 13.46、western mosquitofish 140.58、双方7/7増。最終CPUE 13.545/2.397 fish/m²。全水域面積は幅欠測・wetness不整合で推定不能。希少基準、捕獲容易性・生残・加入・移動の交絡。個体数増加や実移動ではない。</p>
+<p><strong>広域非支持。</strong> 全国378調査間隔118河川区間、主モデル327間隔67区間。低流量日割合10ポイント増に対し総CPUE+1.55%［−3.43,+6.79］、有効分類群−.61%、均等度−.35%、12/12区間0を含む。年次低流量proxyと短期の実減水は異なる。凍結全国水文順序FAILを変更しない。論文化するなら魚の局所濃縮と水域面積・総個体数を分け、実面積を伴う独立資料を得てから。</p>
+<p><a href="https://github.com/zuizui0223/suiiki/blob/8e11098a8482f724d7f70bd9c4ccbcdbb45200b4/docs/rio_grande_effort_results_and_area_sensitivity.md">局所CPUE原結果</a>・<a href="https://github.com/zuizui0223/suiiki/blob/8e11098a8482f724d7f70bd9c4ccbcdbb45200b4/docs/low_flow_concentration_contract.md">全国診断</a></p>
+<h2>8. その他の支持・反証・編集</h2>
+<table>
+<tr><th>研究</th><th>判定・数値・意味</th></tr>
+<tr><td><a href="https://github.com/zuizui0223/payoff/pull/460">PAYOFF</a></td><td>凍結18地点114地点年、平均利得+3.754・中央値−.915 day²、6/18改善、局所・暦両方に勝つ4地点。一般化非支持。6地点30年の事後診断ではorigin-only MSE39.091、暦38.425、過去中央値26.750。14日待つと実行可能到着MSE−13.682 day²だがoracle制約損失+13.245。モデル診断、実渡り・適応度でない。 <a href="https://github.com/zuizui0223/payoff/pull/462">#462</a></td></tr>
+<tr><td><a href="https://github.com/zuizui0223/keiba/pull/167">KEIBA</a></td><td>2001–05勝馬速度q90の2016–20における順位は芝短距離−31.446、芝中−15.192、ダート短−17.908、中−7.967 pp。68文脈・2,719/2,546レース、両重み同方向、42枠中23 HOLD。歴史的競争基準の移動、遺伝的育種効果・赤の女王機構未同定。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/izu-core/pull/689">IZU-CORE</a></td><td>R5歴史2ファイルを元SHA256と完全一致で復元、10表64 cohort・440 interval差行、125,431 bytes原表再現、JSON差0。2 metadata companion未解決、復元ファイル本体は保持せず。#688図5最小4.38→8.5pt、63テキスト49数値・18 mark保存、7他PDF同一。新しい進化効果なし。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/island/pull/381">ISLAND</a></td><td>棚卸し、南213島の既存浅筒−.1451 Holm .00716、深筒+.1638 .01416を回収。Direct・北部共通分母・native不成立。新規fitではない。#382辞書18ラベル修正、数値不変、#377 54/54 manifest確認。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/island-B/pull/1">ISLAND-B</a></td><td>同じ5属の主2検定FAIL、native判定35島21,682部分集合の条件付き方向維持は既報、熱帯15/8/9&lt;30/10/10。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/adaptive-gain/pull/255">ADAPTIVE-GAIN</a></td><td>81地域1,225状態5,110記録の順序モデル再現、利得+.01165667、事後最良固定比+.00462774、実認知でない。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/egwee/pull/87">EGWEE</a></td><td>v0.3理論を主本文、観測再解析をSI。独立実証未確立。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/fcp/pull/297">FCP</a></td><td>#296訪花結合support不足。447,500写真を年分離した地理再現は設計のみ。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/azami/pull/181">AZAMI</a></td><td>前日方向中立結果を当日新発見に再計上しない。PR本文は原artifact取得制約を記載、追加検証未確認。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/alan/pull/103">ALAN</a></td><td>JVS原稿の湿潤偏り+.534、減少種対比+.355は既存。機構未同定。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/tetsu/pull/34">TETSU</a></td><td>HWI+.0294、草丈−.0353、蝶・植物相+.0642は既存。鉄道上の実餌供給・閉鎖回復は未確定。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/Structural/pull/475">Structural</a>・<a href="https://github.com/zuizui0223/onishibari/pull/4">ONISHIBARI</a></td><td>PR更新、当日の追加実測未確認。</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/mois/pull/206">MOIS</a>・284b</td><td>sealed新最終判定として確認なし。pipelineを結論へ昇格させない。</td></tr>
+</table>
+<h2>9. 全リポ横断統合</h2>
+<p>昨日は乾燥ストレスに伴う群集内再配分、花形質類似・分化が中心だった。今日は「同じ資源・機能・状態でも、何を分母にしどの段階で測るかによって生態学的評価が変わる」を別の観測系で具体化した。KANSOの年次回復≠累積補償、FDの局所冗長性≠遠隔記録被覆、BALANCEの花粉総量≠正当受粉配分、BOIDSの魚群への鳥随伴割合≠単位努力遭遇、SUIIKIの採集CPUE≠全水域個体数、TURNOVERの生産量≠資源軸FD。相補的だが、これらは同一因果法則やメタ解析ではない。真の補償・繁殖・生存へ接続するには独立した同一分母の実測が必要。特にFDの厳格次数対照、BOIDSの広域FAIL、SUIIKIの年次FAILは結論上限を決める。</p>
+<h2>今日の最重要3点</h2>
+<ol><li>KANSO：38か国の森林年輪で翌年の低成長と6年間の累積負偏差。回復と補償を分離できた。</li><li>FD：局所−1.95 pp、遠隔+6.04 ppの順位逆転を統合原稿に反映。厳格条件の弱化も明記。</li><li>BALANCE・TURNOVER・BOIDS：実花粉の配分、資源軸FD、捕食段階を分ける生態学的結果。単なる予測改善や方法論とは区別。</li></ol>
+<h2>次に回収すべき解析/検証</h2>
+<table>
+<tr><th>優先</th><th>次の検証</th></tr>
+<tr><td>KANSO</td><td>独立年輪・GPP資料で同じ年次/累積/再来定義、実炭素量とは別。</td></tr>
+<tr><td>FD</td><td>同一資源・同一遠隔ロスターの凍結検定に必要な原ZIP回収。既存成功解析は再実行せず、実送粉・繁殖の独立資料へ。</td></tr>
+<tr><td>BALANCE</td><td>同一訪花で体表花粉→正当柱頭→種子を追跡。</td></tr>
+<tr><td>TURNOVER</td><td>独立の栄養実験、処理前固定のN・光資源測定と同一バイオマス比較。</td></tr>
+<tr><td>BOIDS/SUIIKI</td><td>魚群・餌の実測密度/面積と捕食者行動を同時測定、独立船・海域・河川。</td></tr>
+<tr><td>PAYOFF</td><td>凍結18地点の結果を維持、実出発・移動時刻の独立資料。</td></tr>
+<tr><td>IZU-CORE/ISLAND</td><td>残存原資料・権利・著者承認、科学結果を変えない。</td></tr>
+</table>
+<p>公開対象はresearch-dailyのMarkdown/HTMLと両索引のみ。科学コード、結果、契約、閾値、既存ホームは変更しない。</p>
+</main></body></html>
