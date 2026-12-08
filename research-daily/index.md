@@ -2,7 +2,11 @@
 
 ## 最新レビュー
 
-- [2026-12-08](2026-12-08.html) — 66リポ・17更新。AZAMI生観測形質共有、FCP年代間再現、SUIIKI段階予測、GESUI空間時間差、BOIDS防衛、KANSO実蓄積。
+- [2026-12-09](2026-12-09.html) — 66リポ・17更新。KANSO森林収支、ISLAND生活史、MINA三種海氷、SUIIKI気候調整、FCP地理頑健性、TURNOVER・BOIDS。
+
+**[2026-12-08 — 66 repos / 17 updated / 49 no update detected](2026-12-08.html)** — 66リポ・17更新。AZAMI生観測形質共有、FCP年代間再現、SUIIKI段階予測、GESUI空間時間差、BOIDS防衛、KANSO実蓄積。
+
+[2026-12-08 完全版Markdown](2026-12-08.md)
 
 **[2026-12-07 — 66 repos / 21 updated / 45 no update detected](2026-12-07.html)** — KANSO北半球年輪、FD資源ニッチの局所/遠隔非同調、BALANCE花粉配分、TURNOVER窒素資源軸、BOIDS捕食・餌機会、SUIIKI局所CPUEと広域非支持。
 
