@@ -2,6 +2,10 @@
 
 ## 最新レビュー
 
+- [2026-12-13](2026-12-13.html) — 68リポ・7更新。KIRI霧の年代再現、AZAMI分断分布・環境機会、MINA鉛直analog、IWE長期子孫、PAYOFF時間予算。
+
+[2026-12-13 完全版Markdown](2026-12-13.md)
+
 - [2026-12-12](2026-12-12.html) — 67リポ・15更新。IWE父性経路・配分、BALANCE繁殖障壁、AZAMI BIO4/BIO15、MINA同時analog、FCP距離、GESUI計数帰無。
 
 [2026-12-12 完全版Markdown](2026-12-12.md)
