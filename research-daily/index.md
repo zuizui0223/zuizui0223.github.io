@@ -1,6 +1,7 @@
 # Research Daily
 
 ## 最新レビュー
+- [2026-12-18](2026-12-18.html) — 68リポ・7更新。AZAMI CHELSA・空間移送・共分散、KIRI全球台帳と雲霧林79地点、ALAN優占種、GESUI羽化時期、TETSU頻度、MINA B.8.2。 [Markdown](2026-12-18.md)
 
 - [2026-12-17](2026-12-17.html) — 68リポ・6更新検出。AZAMI花型別気候中心と幅・帰無、KIRI九州昼夜差と山岳物理、BATTER第三種反証、MINA深度・繁殖段階、ALAN光選択・種子補償。
 
