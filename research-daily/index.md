@@ -1,6 +1,8 @@
 # Research Daily
 
 ## 最新レビュー
+- [2026-12-21](2026-12-21.html) — 68リポ・13更新検出（12月20日欠測を含む回収）。FD属構成、MINA時間費用、BATTER保留森林、島A/B機構検証、KIRI地上霧、AECO地域寄与。 [Markdown](2026-12-21.md)
+
 - [2026-12-19](2026-12-19.html) — 68リポ・20更新検出。BATTER翼指比・逆転、FD二重分類、MINA餌深度・潜水、AZAMI超体積、ALAN湿潤性、FCP勾配、BITA少数型。 [Markdown](2026-12-19.md)
 
 - [2026-12-18](2026-12-18.html) — 68リポ・7更新。AZAMI CHELSA・空間移送・共分散、KIRI全球台帳と雲霧林79地点、ALAN優占種、GESUI羽化時期、TETSU頻度、MINA B.8.2。 [Markdown](2026-12-18.md)
