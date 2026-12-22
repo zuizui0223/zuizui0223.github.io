@@ -1,6 +1,8 @@
 # Research Daily
 
 ## 最新レビュー
+- [2026-12-23](2026-12-23.html) — 68リポ・7更新検出。AZAMI大陸間R1・在来気候対照、KIRI独立谷風補正と霧反証、ISLAND図復元・出典監査、MINA r7、MOIS工程。 [Markdown](2026-12-23.md)
+
 - [2026-12-22](2026-12-22.html) — 68リポ・7更新検出。BATTER v19・歴史的配分、ISLAND H4と5図、KIRI接地・公開比較、AZAMI GEB v28、ISLAND-B v38、MOIS工程。 [Markdown](2026-12-22.md)
 
 - [2026-12-21](2026-12-21.html) — 68リポ・13更新検出（12月20日欠測を含む回収）。FD属構成、MINA時間費用、BATTER保留森林、島A/B機構検証、KIRI地上霧、AECO地域寄与。 [Markdown](2026-12-21.md)
