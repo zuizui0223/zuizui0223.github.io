@@ -1,6 +1,8 @@
 # Research Daily
 
 ## 最新レビュー
+- [2026-12-26](2026-12-26.html) — 68リポ・8更新検出。KIRI V1.1/V1.2視差・植物、BATTER DB v1.2、MINAオキアミ、AZAMI輪郭監査、島B在来マメ科、島A/MOIS工程。 [Markdown](2026-12-26.md)
+
 - [2026-12-25](2026-12-25.html) — 68リポ・7更新検出。KIRI年霧頻度・90m参考地図、FDマメ科の大型訪花者喪失、ISLAND H3b最終稿、SUIIKI支持監査、MOIS工程。 [Markdown](2026-12-25.md)
 
 - [2026-12-24](2026-12-24.html) — 68リポ・11更新検出。ISLAND原植物相99.89%厳格復元とH2、FDマメ科依存、KIRI年代再現・韓国霧、BATTER217地点、島B実訪花・結実、AZAMI v41、MINA r8。 [Markdown](2026-12-24.md)
