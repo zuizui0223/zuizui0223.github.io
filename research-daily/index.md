@@ -1,6 +1,8 @@
 # Research Daily
 
 ## 最新レビュー
+- [2026-12-28](2026-12-28.html) — 68リポ・13更新検出。AZAMI GrabCut固定、KIRI V1.5、島B根粒菌反証、BATTER/AECO機構、Tampa早期警告。 [Markdown](2026-12-28.md)
+
 - [2026-12-27](2026-12-27.html) — 68リポ・10更新検出。BATTER中心と幅、FDマメ科除外、島B帰化・根粒型、KIRI V1.3・遮蔽反証、AZAMI軸修正、SUIIKIサイズ。 [Markdown](2026-12-27.md)
 
 - [2026-12-26](2026-12-26.html) — 68リポ・8更新検出。KIRI V1.1/V1.2視差・植物、BATTER DB v1.2、MINAオキアミ、AZAMI輪郭監査、島B在来マメ科、島A/MOIS工程。 [Markdown](2026-12-26.md)
