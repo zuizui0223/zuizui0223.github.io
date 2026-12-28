@@ -1,6 +1,8 @@
 # Research Daily
 
 ## 最新レビュー
+- [2026-12-29](2026-12-29.html) — 68リポ・16更新検出。島B木本性の段階再編、KIRI V2.0・V2.1候補、BATTER餌macro SDM、AZAMI三形質export、FROGCS・PAYOFF・Tampa。 [Markdown](2026-12-29.md)
+
 - [2026-12-28](2026-12-28.html) — 68リポ・13更新検出。AZAMI GrabCut固定、KIRI V1.5、島B根粒菌反証、BATTER/AECO機構、Tampa早期警告。 [Markdown](2026-12-28.md)
 
 - [2026-12-27](2026-12-27.html) — 68リポ・10更新検出。BATTER中心と幅、FDマメ科除外、島B帰化・根粒型、KIRI V1.3・遮蔽反証、AZAMI軸修正、SUIIKIサイズ。 [Markdown](2026-12-27.md)
