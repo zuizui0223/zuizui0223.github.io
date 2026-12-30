@@ -1,0 +1,111 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research Daily 2026-12-31</title><style>body{max-width:1050px;margin:auto;padding:30px 22px;background:#0e171a;color:#e9f0ed;font:16px system-ui,-apple-system,sans-serif;line-height:1.75}h1,h2,h3{line-height:1.35;color:#f5fff9}h2{border-bottom:1px solid #39504b;padding:20px 0 8px}h3{margin-top:28px}a{color:#abd9c9}a:hover{color:#e5fced}table{border-collapse:collapse;display:block;overflow-x:auto;width:100%;font-size:.85rem}th,td{border:1px solid #334d49;padding:9px 12px;vertical-align:top;text-align:left;min-width:100px}th{background:#1c3030}tr:nth-child(even){background:#132320}strong{color:#f2ffb3}nav{margin-bottom:22px}main{overflow-wrap:anywhere}p{margin:12px 0}li{margin:6px 0}code{color:#dae7ee;overflow-wrap:anywhere}</style></head><body><nav><a href="../">← Home</a> / <a href="index.html">Research Daily</a> / <a href="2026-12-31.md">Markdown</a></nav><main><h1>GitHub 全リポ日次研究レビュー — 2026-12-31</h1>
+<p>実行基準：2026-12-31 06:01:45 JST（Asia/Tokyo）。比較起点：2026-12-30 06:01:05 JST。接続済みGitHubからownerのリポ一覧を再取得し68件（前日比増減0）。更新検出11（研究10、公開サイト1）、未検出57。研究Actions 989、サイト5。default branchのコミット検索78件（サイト1を含む）。更新PR検索37件、独立Issue検索0件。PRは編集・状態変更も含む。新規実証結果の数ではない。</p>
+<h2>実際に何が変わったか</h2>
+<table>
+<tr><th>リポ</th><th>Actions</th><th>主な変更・判定</th></tr>
+<tr><td><a href="https://github.com/zuizui0223/Tampa/pull/183">Tampa</a></td><td>528</td><td>v402のmain統合、PR172–183、v404–474の海草力学・波形・鉛直流速・水槽外部比較・5図原稿。新規限定モデル支持・反証</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/kiri/releases/tag/realfog-japan-v1.2">KIRI</a></td><td>178</td><td>写真から推定した斜面霧v1.0、RealFog v1.2正式公開・README更新。技術支持</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/island-B/pull/28">ISLAND-B</a></td><td>101</td><td>v155–161をmain統合、v162–174、複数島祖先分布、BM/OU、繁殖保証・地形。新規限定支持・反証</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/mois/actions/runs/52836487329">MOIS</a></td><td>101</td><td>写真・署名・ROI・集計。最終推論未確認</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/suiiki/actions/runs/52761902600">SUIIKI</a></td><td>37</td><td>43 mainコミット、河川網・donor・水域量3定義・月別実データ。探索支持・最新厳格検証非支持</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/frogcs/commit/d3555b71">FROGCS</a></td><td>17</td><td>READMEの参考資料化、PR192の更新、再現性QA。新規科学数値未採点</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/azami/pull/375">AZAMI</a></td><td>10</td><td>PR372–375 main統合、v51の種内変異・SI・降水期間感度。既存結論強化</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/fd/pull/186">FD</a></td><td>9</td><td>PR184–186、種交代の非対称、同属外バックアップ、次数固定帰無。新規限定支持</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/island/actions/runs/52830751896">ISLAND</a></td><td>8</td><td>全種形質ledger再生成。資料工程</td></tr>
+<tr><td><a href="https://github.com/zuizui0223/batter/pull/197">BATTER</a></td><td>0</td><td>PR196–197、形質×気候・餌・高度、立体FD、既存解析訂正。探索支持</td></tr>
+<tr><td>公開サイト</td><td>5</td><td>12月30日レビュー、QA失敗を確認。科学成果ではない</td></tr>
+</table>
+<h2>肯定的結論・生態学的解釈</h2>
+<h3>Tampa — 海草自身の負荷軽減と付着動物の負荷増幅は、流れの構造に依存する</h3>
+<p><strong>新規に支持された（条件付きモデル結果）。</strong> Bodega Bay 44、Oregon 8、San Diego 75、Washington 51の計178トランセクト、6端脚類を固定。柔軟性を変えた同一幾何の比較で、葉全体の抗力・基部モーメントが減少し、動物の抗力・トルクがともに増加するケースを数値安定性も含めて比較。Ca=500で一様正弦流34件、KC/Re依存抗力34件、波形非対称8件、鉛直せん断10件、両方6件（全San Diego）。Ca=426では16、17、3、1、0件。適格条件には非接地・数値収束が含まれ、数の変化は力学と適格性の両方を反映する。</p>
+<table>
+<tr><th>M5で残った6例</th><th>柔らかい葉と硬い葉の対比</th></tr>
+<tr><td>葉全体の抗力</td><td>−34.5〜−37.2%</td></tr>
+<tr><td>基部モーメント</td><td>−56.7〜−57.8%</td></tr>
+<tr><td>動物平均抗力</td><td>+1.3〜+20.4%</td></tr>
+<tr><td>動物平均トルク</td><td>+35.9〜+99.0%</td></tr>
+</table>
+<p>6例中4例は6分類群すべてで両動物条件を満たす。海底接触は454診断ケース中353で発生し22件の符号分類を変えたが、両仕様の数値条件を満たす22ペアでは分類変化0。非接地でも逆転は生じるモデルであり、接地効果の大きさは未確定。局所の相対流速と回転を積分抗力と分けることが生態学的問いへの答えで、エネルギーが植物から動物へ保存的に転送されるという意味ではない。</p>
+<p>独立した既刊水槽比較では、M0→M5のMAEが先端移動46.3→40.3 mm、位相20.8→19.7°、図から再構成した抗力11.08→3.02 mN、309条件の群落高さ5.99→5.66 mm。反対にセンサー2ケースのピークMAEは3.39→3.66 mN（実測流速プロファイルでも3.40）。力の絶対値はまだ不確か。</p>
+<p><strong>既存結論が強化された（保持可能葉面積）。</strong> 19地点・36地点日、検出1,068分類群×トランセクト、相対個体数1,032行。140時間の波浪から推定した保持可能面積を、幾何面積＋環境に追加することで、6仕様の地域保留MSE改善は検出4.05〜6.26%、相対個体数1.47〜3.53%。M5で5.51%、2.71%、地点保留4.31%、3.45%。M5の全地域で両指標が改善したが、地域保留では分類群identityのみのモデルの方が良い。全地域をモデル開発に使用しており完全外部地域検証ではない。実際の動物の保持力・疲労・再加入は未測定。</p>
+<p>論文化：植物の表面積と力学的に利用可能な生息面積を区別する。局所負荷逆転は特定の流れで成立する機構として扱い、一般的な負荷増幅とはしない。v474の5図、本文とSIはPR183上。v402はmain統合済み。<a href="https://github.com/zuizui0223/Tampa/pull/174">v409</a>・<a href="https://github.com/zuizui0223/Tampa/pull/181">v457</a>・<a href="https://github.com/zuizui0223/Tampa/blob/eacd440777a638704f04324e49b9838fdada30bf/eelgrass-mechanics/paper/manuscript474.md">v474本文</a>・<a href="https://github.com/zuizui0223/Tampa/blob/eacd440777a638704f04324e49b9838fdada30bf/eelgrass-mechanics/paper/supplement474.md">SI</a>。</p>
+<h3>ISLAND-B — 地形的隔離と繁殖保証による分岐・範囲拡大の非同調</h3>
+<p><strong>新規に支持された限定的結果。</strong> v171の単一地域端点からv172の複数島同時分布を許すCTMCへ拡張。8,264島の中心から250/500 kmの地域群を作り、v172は範囲33,652、気候・形質共通4,701、機能のみ7,194ケース。50モデル、32 BM/OUプロファイル、24合成史検証。v174では同じ45,547ケースを再計算し、180パネル中120 fit。現在の分布を使う祖先端点モデルであり、移動・種分化・遺伝子流動の実測率ではない。遷移率は固定仮定。</p>
+<table>
+<tr><th>v173/v174：同一応答標本の標準化係数差</th><th>250 km</th><th>500 km</th></tr>
+<tr><td>果実形成自殖能力×地形分断：分岐−範囲拡大 v173</td><td>+.315 (Holm .0370)</td><td>+.415 (.0308)</td></tr>
+<tr><td>同：重複娘分岐−範囲拡大 v174</td><td>+.306 (.0433)</td><td>+.396 (.0287)</td></tr>
+<tr><td>複合繁殖保証×FD×分断：範囲拡大 v173</td><td>+.083</td><td>−.343 (.00057)</td></tr>
+</table>
+<p>果実形成による自殖能力指標で分岐と局所範囲拡大の相対応答が異なることは両スケールで残る。ただし分岐が絶対的に増えること、送粉FDを含む一貫した三重交互作用、分岐増加と移動減少の同時成立は未支持。実測自殖の地域文脈は焦点属を除外した代理であり、投影訪花ネットワークは実効送粉ではない。</p>
+<p>v174の主仮定で娘端点が島を共有する割合96.0%/95.8%、親・娘とも同一単島45.1%/42.9%、親分布を分割して残す厳格な非重複.6%/.8%。高速遷移仮定では250 kmの重複85.8%、低速97.8%。現生の地域内サンプル姉妹種も2,200/2,388、2,781/3,036組が分布重複。これらは同所的種分化率ではない。現生姉妹の複合保証×分断による重複低下は500 kmのみ（β=−.564、Holm .0067）。自殖果実形成単独では再現しない。姉妹種の直接的気候比較は非重複の固定効果支持11/15行と不足、樹高・種子質量のBM/OUで非重複の一貫した効果なし。250 kmの種子質量の自殖×分断×非重複の比較だけ負（BM −.071、Holm .0199、OU −.076、.0193）、500 km未支持。</p>
+<p>v166–170では環境異質性と絶対気候分化の対応は継続し、利用可能な気候を調整すると弱まる。一般的な繁殖保証による気候・機能進化のデカップリングは未支持。論文化：島内環境機会、地形分断、局所範囲拡大と分岐を別の応答として扱う。繁殖保証は分岐対範囲拡大の相対配分に関係する候補であり、因果的な種分化促進ではない。Actionsは合成史と匿名集計の独立再計算で、非公開入力の再実行ではない。<a href="https://github.com/zuizui0223/island-B/pull/20">v166</a>・<a href="https://github.com/zuizui0223/island-B/pull/26">v172</a>・<a href="https://github.com/zuizui0223/island-B/blob/52a461e068247b21bbe6ae0cdd58275df3515614/analysis/b_own_db_radiation_v173/README.md">v173原結果</a>・<a href="https://github.com/zuizui0223/island-B/blob/60d47ab179fbd96b821ac804d0a6e96ec574fdc2/analysis/b_own_db_radiation_v174/README.md">v174原結果</a>・<a href="https://github.com/zuizui0223/island-B/actions/runs/52758618977/job/163293350431">検証job</a>。</p>
+<h3>BATTER — 機能的形質によって対応するニッチ軸が異なる</h3>
+<p><strong>新規に支持された探索結果。</strong> PR197の6形質×4領域（24検定中5つが補正後支持）。低い声は乾燥した気候（順位相関+.35、386種、補正p=.005）、林冠上利用（+.77、36種、p=.008）と対応。発声持続時間も林冠上（+.86、p=.005）。同じ154種で降水量との相関は声の低さ−.42、翼指比+.08、強さの差.34［.05,.51］。これは追加探索。降水量は開放性の代理で植生の直接測定ではない。声と気候の関連自体には先行研究がある。</p>
+<p>果実食の第III指/第V指と利用植物最大樹高の科内関連は、ヘラコウモリ科+.55（41種）、オオコウモリ科+.76（18種）、統合+.62、Holm .0003。旧世界21種に拡大し不一致計測を置換した保守仕様では+.63、p=.003、統合+.57、p=.0003。亜成体CT6種を外すと旧世界+.43、p=.11。植物最大樹高は果実位置・実採餌高度ではない。指→餌高→飛行高という媒介経路は未支持。別解析では32森林中29森林で指比と高さが同方向（.48、p=.0003）。ただし24検定の同時比較の鉛直指比は補正p=.099。立体FDの上下方向予測は音響13/15、指15/17、実際の上下差そのものは帰無と区別できない。努力量不明・重複集計を除く訂正で高さのR² .24→.40（55種、p=.0035）、近縁種の予測R² .02→.37。声の持続時間の異常値除外で気候関係の補正p=.046→.053。</p>
+<p>論文化：感覚形質と飛翔形態は気候・空間・餌に異なる対応を示す。開放空間という物理的機構はGEDI直接観測で追加検証し、食性分類を形質だけから予測できるとはしない。<a href="https://github.com/zuizui0223/batter/pull/197">PR197</a>・<a href="https://github.com/zuizui0223/batter/blob/6a4f4a54138023bfea0e586d112f09fc2937493a/analysis/trait_niche_map_v1/RESULT.md">形質×ニッチ原表</a>・<a href="https://github.com/zuizui0223/batter/blob/6a4f4a54138023bfea0e586d112f09fc2937493a/analysis/macro_vertical_food_v1/RESULT.md">果実食原結果</a>。</p>
+<h3>FD — バックアップの非対称性の大部分はネットワーク次数で説明できる</h3>
+<p><strong>新規に支持された限定的な記述結果。</strong> 固定389植物・205ハナバチ・8,128出典行、同じ4グラフパネルで、焦点相互作用の相手を共有する異属候補の有無を比較した。以下は地域等重みの割合。次数固定Curveball帰無で種と全種次数を保存した。</p>
+<table>
+<tr><th>パネル</th><th>植物−ハチの観測差 (pp)</th><th>次数帰無差 (pp)</th><th>残差 (pp)</th></tr>
+<tr><td>500 km pooled</td><td>36.94</td><td>34.62</td><td>2.32</td></tr>
+<tr><td>500 km source-cell</td><td>33.38</td><td>31.90</td><td>1.48</td></tr>
+<tr><td>1000 km pooled</td><td>32.74</td><td>31.03</td><td>1.71</td></tr>
+<tr><td>1000 km source-cell</td><td>30.97</td><td>29.85</td><td>1.12</td></tr>
+</table>
+<p>観測された差の約94–96%を次数帰無が再現する。植物側の異属候補あり85.2〜88.9%、ハチ側51.0〜56.2%。属別次数まで固定すると候補数・有無は設計上不変であり独立な裏付けではない。全辺の形質rank qualityの差もほぼ帰無で再現。属別帰無の辺移動率は.8〜1.3%と低い。次数・系統順位を揃えた同一焦点辺の条件付き比較は4地域のみで8地域条件未達。4パネルは相関しており、有限チェーン帰無は近似。実際の代替訪花や送粉効率ではない。</p>
+<p>論文化：機能的に近い相手が残り得る構造は、分類群構成と相互作用次数からまず生じる。 intrinsicなハナバチの代替困難性ではなく、構造上の候補供給と条件付き形質選別を分離する。外部DB境界CIも成功。<a href="https://github.com/zuizui0223/fd/pull/186">PR186</a>・<a href="https://github.com/zuizui0223/fd/actions/runs/52745865307/job/163250313002">原結果job</a>。</p>
+<h3>SUIIKI — 水域の量と持続性を分離し、魚類種数との関係を比較</h3>
+<p><strong>新規に支持された限定的なマクロ関連／最新の直接時系列では非支持。</strong> 同一2,086流域・200ブロックの3水域量比較で、総水域範囲β=.099、時間平均水域量+.125、持続水域量+.144（p=.00000124）。R²=.451/.455/.459。ブロック・地域調整の2,002流域でも持続水域量+.0828［.0423,.1232］。3水域量を同時投入では+.1029［.0258,.1801］、p=.0093。全変数投入では+.0952、Holm .0587。等柔軟性の地域差検定では持続水域量の地域差Holm .01535、Australasia +.306、Indo-Malay +.206、Nearctic +.417、他3地域は区間0を含む。</p>
+<p>別の2,214流域モデルで持続性×河川網隔離+.1206［.0681,.1731］、Holm .0000605、量×持続性−.0765［−.1244,−.0285］、Holm .00953。局所ブロック調整でも前者+.0678、p=.00032、非線形調整+.0740、p=.0120。低持続性における隔離の負の傾き−.100［−.168,−.031］。高持続性では+.0013［−.084,.087］で正効果ではない。この結果は長期的な水域指標を使うもので、独立の直接月別時系列の検証とは別。</p>
+<p>最新2022–2024月別解析：対象2,530流域、2,185,760記録、観測あり1,496,922、適格651、共通558流域78ブロック。欠測を乾燥に置換しない観測対の集約。時間平均量を固定すると規則性+.0239［−.0818,.1295］、連続性−.0346［−.1425,.0734］、網上隔離−.1455［−.3214,.0304］、Holm 1/1/.311。交互作用joint p=.247、平均量による修飾p=.161、局所ブロック調整では.886/.645。地域差も補正後なし。厳格直接時系列の共通65流域は不足で空間保留比較なし。したがって一般的な時間的規則性の独立効果を主張しない。論文化候補は持続的水域の地域依存的な寄与と量・時間構造の分離。実魚類turnoverと動的Boidsの一般化は未成立。<a href="https://github.com/zuizui0223/suiiki/actions/runs/52745226311/job/163248188486">水域量3定義</a>・<a href="https://github.com/zuizui0223/suiiki/actions/runs/52756435748/job/163285972481">地域差</a>・<a href="https://github.com/zuizui0223/suiiki/actions/runs/52731305354/job/163201270863">条件付き傾き</a>・<a href="https://github.com/zuizui0223/suiiki/actions/runs/52761902600/job/163304500253">直接時系列</a>。</p>
+<h3>AZAMI — 花の彩度と降水季節性の関連は降水量の集計期間を変更しても残る</h3>
+<p><strong>既存結論が強化された。</strong> v51の観察・マッチング・重み・モデルを維持しCHELSA月別24ラスターのハッシュを照合、年降水の15推論を再現。PR375はmain統合。点別p値：</p>
+<table>
+<tr><th>降水量集計期間</th><th>降水×向き</th><th>日射×向き</th><th>降水季節性×彩度</th></tr>
+<tr><td>年間</td><td>.04233</td><td>.01860</td><td>.000745</td></tr>
+<tr><td>最暖四半期</td><td>.08069</td><td>.02300</td><td>.000828</td></tr>
+<tr><td>5℃以上の月</td><td>.37789</td><td>.01338</td><td>.001006</td></tr>
+<tr><td>撮影月</td><td>.14629</td><td>.02378</td><td>.001392</td></tr>
+<tr><td>撮影前3か月</td><td>.16115</td><td>.01075</td><td>.001308</td></tr>
+</table>
+<p>彩度と降水季節性のみ各仕様内および15焦点比較のHolmを通過、全75検定の一括Holmではすべて非支持。季節性は固定のまま降水量の期間を交換したため、季節性自体の期間効果を検定したわけではない。降水量と彩度はどの期間も明確な対応なし。年降水と向きは年仕様以外で点別5%を通過しない。生育期ゼロ割当5観察、共分散パラメータの境界到達もある。論文化：水分環境の季節変動と花色頻度の関係は、単純な降水量・発育直前の色素誘導だけでは説明しにくい。色型の地域的選別、可塑性、他の気候共変量の区別は未検証。年仕様をmain、期間比較をSI S3.3に追加。本文15頁、SI5頁、5図変更なし。<a href="https://github.com/zuizui0223/azami/pull/375">PR375</a>・<a href="https://github.com/zuizui0223/azami/tree/67d2167c0782d1906a13c9b7dfbf67559607c0fe/reports/v51_rain_windows/">全結果</a>。</p>
+<h3>KIRI — RealFog Japan v1.2 正式公開</h3>
+<p><strong>新規に支持された技術結果。</strong> 2026-12-30 21:41:49 JST公開、36 MB、600m以上・1991–2020年・約500m。屋久島と写真8斜面のみを補正。344,609画素中1,789（約0.5%）変更。残りはv1.1と同じ。</p>
+<table>
+<tr><th>写真参照MAE (pp)</th><th>v1.1</th><th>v1.2</th></tr>
+<tr><td>8斜面・年除外</td><td>7.2</td><td>4.5</td></tr>
+<tr><td>九州4斜面・年除外</td><td>7.2</td><td>4.3</td></tr>
+<tr><td>屋久島・カメラ除外</td><td>15.2</td><td>5.1</td></tr>
+</table>
+<p>別データとして10斜面11,647枚（日中・2011–2026）、標高50m別の写真遮蔽を公開。660枚のAI基準判読、人の確認未実施。遮蔽から視程1km未満の霧頻度へ較正した推定値で、直接視程測定ではない。屋久島北西側・1,550m以上・夜間、12月26日以降の火山カメラによる独立追加検証は公開時点で未実施。同一標高の近接斜面間の精度は未確立。論文化：広域霧頻度モデルにカメラで制約された局所補正を加えることで山域間の水分環境推定を改善する。霧水供給や植生への接触・実効100m分解能は別問題。<a href="https://github.com/zuizui0223/kiri/releases/tag/realfog-japan-v1.2">Release</a>・<a href="https://github.com/zuizui0223/kiri/commit/3b7de84de4cb9a537126031827bf39656a68ac97">README更新</a>・<a href="https://github.com/zuizui0223/kiri/pull/9">写真データ</a>。</p>
+<h2>工程進捗・反証・FAIL・未確定</h2>
+<ul>
+<li>ISLAND-A：115,328種の全種export、出典付き90,587行、報告42,743セル、推定2,309セル、全5形質既知401種。前回値と同じ。1,499,264セルは管理対象総数。新規実証なし。<a href="https://github.com/zuizui0223/island/actions/runs/52830751896/job/163540022355">ledger job</a>。</li>
+<li>FROGCS：READMEを研究参考資料へ変更。PR192と再現性・構造QA成功。今回新しい推定値は採点できていない。<a href="https://github.com/zuizui0223/frogcs/pull/192">PR192</a>・<a href="https://github.com/zuizui0223/frogcs/actions/runs/52655642689">QA</a>。</li>
+<li>MOIS：最新累積runはinspectのみ成功、cumulative/testsはスキップ。3,141原写真runも確率検定・ROI・sealはスキップ。新規sealed/final empirical endpoint未確認。<a href="https://github.com/zuizui0223/mois/actions/runs/52836487329">累積</a>・<a href="https://github.com/zuizui0223/mois/actions/runs/52835874695">原画像</a>。</li>
+<li>Tampa：力学逆転は流れの仕様に敏感、実動物検証なし、分類群のみの地域保留モデルに未勝利。</li>
+<li>ISLAND-B：分岐促進・島間移動抑制の同時支持、歴史的同所的種分化、機能・気候の進化速度の一貫した非同調は未成立。</li>
+<li>BATTER：音響→餌分類、指→餌高→飛行高、採餌様式による役割切替の機構は未支持。</li>
+<li>FD：次数・系統を条件付けた内在的な機能代替の非対称性は未確定。</li>
+<li>SUIIKI：直接月別時系列の規則性・連続性・隔離の主要検定は未支持。データ不足は無効果の証明ではない。</li>
+</ul>
+<h2>全リポ横断統合</h2>
+<p>今日の共通点は「利用できる量」と「機能的に利用できる構造」の分離。Tampaは葉面積と保持可能面積、FDは候補相手の有無と形質選別、SUIIKIは総水域と持続的水域、BATTERは気候と実際に利用する資源の高さを区別する。島Bは分岐と範囲拡大を異なる過程として比較できる段階に進んだ。AZAMIは降水の平均量と季節変動の生態的意味を分けた。これらは研究横断の統合仮説であって、共通因果法則の実証ではない。</p>
+<h2>今日の最重要3点</h2>
+<ol>
+<li>Tampa：同一178トランセクトで力学逆転が34→6例に減るが、保持可能葉面積による環境対照からの地域保留改善は検出5.51%、相対個体数2.71%と残る。5図・本文・SIがPR183に揃った。</li>
+<li>ISLAND-B・BATTER：果実形成自殖能力と地形分断の分岐−範囲拡大対比が両スケールで正。BATTERは翼指比と利用植物の樹高の科内関連を2科で確認。いずれも機構の因果証明ではない。</li>
+<li>FD・SUIIKI・AZAMI・KIRI：FDの次数帰無が非対称の94–96%を再現。SUIIKIは持続水域の地域差を支持したが直接月別検証は非支持。AZAMIの彩度関連は期間感度で維持。RealFog v1.2正式公開。</li>
+</ol>
+<h2>次に回収すべき解析/検証</h2>
+<ul>
+<li>Tampa：独立水槽の同時流速・位相・基部反力、動物の保持限界を追加。地域保留で分類群のみを超えるか。</li>
+<li>ISLAND-B：複数島祖先分布の遷移率・不完全検出感度、直接自殖・送粉機能、現生姉妹分布と祖先分岐を分離。共通種のBM/OU検証。</li>
+<li>BATTER：31森林のGEDI個別観測から植生密度・空隙連続長と反響重複距離、翼指骨の交互作用を検証。実際の結実高度を追加。</li>
+<li>FD：次数帰無の独立出典再現と、固定属次数の十分に動く帰無・実送粉効率。</li>
+<li>SUIIKI：直接月別データの支持を拡大し、同一流域・未使用流域で量・規則性・連続性・網上隔離を再検証。</li>
+<li>AZAMI：v51の本文・SI・5図の最終照合。KIRI：火山カメラの未使用日付と同標高地点順位で独立検証。MOISは確定sealのみ。</li>
+</ul>
+<h2>監査範囲</h2>
+<p>全68リポの一覧、期間内Actions総数、グループ化コミット検索、PR/Issue検索を実施。選択した主要PRの変更ファイル、原README・原稿、Release、Actionsログの数値を採点した。全989研究runの成果物ZIP、全非default branch履歴、全PR差分・コメント、原図PDF目視・原解析独立再計算は未実施。特にTampa中間stage、SUIIKI動的河川全run、BATTER全PRファイル、島B全パネル、KIRI新規カメラ収集、MOIS全seal候補は未採点。更新未検出57は完全な無変更の保証ではない。公開サイトの前回関連QA失敗が残り、今回デプロイ・実ブラウザは未確認。公開ページのみ更新し、研究コード・結果・契約・凍結閾値は変更しない。</p></main></body></html>
