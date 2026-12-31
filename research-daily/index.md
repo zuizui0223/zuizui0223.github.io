@@ -1,6 +1,8 @@
 # Research Daily
 
 ## 最新レビュー
+- [2027-01-01](2027-01-01.html) — 68リポ・8更新検出。SUIIKI 361流域・独立eDNA、島B実訪花と別島固有種、BATTER属保留、KIRI物理補正、Tampa厳格対照、島A DB2候補。 [Markdown](2027-01-01.md)
+
 - [2026-12-31](2026-12-31.html) — 68リポ・11更新検出。Tampa v474力学、島B複数島祖先分布、BATTER形質×ニッチ、FD次数帰無、SUIIKI水域量、AZAMI降水期間、RealFog v1.2。 [Markdown](2026-12-31.md)
 
 - [2026-12-30](2026-12-30.html) — 68リポ・15更新検出。AZAMI v51包含・希少度、島B環境機会と機能分化、KIRI全国100m・山地霧、BATTER/FD、Tampa・水中加入・魚類。 [Markdown](2026-12-30.md)
